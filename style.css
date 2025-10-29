@@ -1,0 +1,228 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+svg {
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 10px;
+    /* background-color: black; */
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    text-align: end;
+    gap: 10px;
+    height: 70px;
+}
+
+.links ul {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    margin-top: 28px;
+}
+
+.links li {
+    list-style-type: none;
+    cursor: pointer;
+}
+
+.links li:hover {
+    color: red;
+}
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    margin-top: 28px;
+}
+
+.btn a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn svg:hover {
+    color: blue;
+}
+
+.bar {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.bar input {
+    width: 350px;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.bar input:focus {
+    outline: 2px solid red;
+    border: 2px solid red;
+}
+
+.new {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.delete {
+    font-weight: lighter;
+    text-decoration: line-through;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    height: fit-content;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.card_text {
+    width: 230px;
+    height: 265px;
+    border: 2px solid black;
+    padding: 8px;
+}
+
+.card_1 {
+    background-image: url(download.jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_1 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_2 {
+    background-image: url(download\ \(1\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_2 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_3 {
+    background-image: url(download\ \(2\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_3 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_4 {
+    background-image: url(download\ \(3\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_4 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_5 {
+    background-image: url(download\ \(4\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_5 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_6 {
+    background-image: url(download\ \(5\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_6 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_7 {
+    background-image: url(download\ \(2\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_7 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_8 {
+    background-image: url(download.jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_8 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_9 {
+    background-image: url(download\ \(3\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_9 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
+
+.card_10 {
+    background-image: url(download\ \(4\).jpg);
+    width: 230px;
+    height: 230px;
+}
+
+.card_10 span {
+    background-color: antiquewhite;
+    border-radius: 1rem;
+    padding: 3px;
+}
